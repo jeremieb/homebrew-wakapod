@@ -1,15 +1,15 @@
 class Wakapod < Formula
   desc "Terminal client for Wakapod"
   homepage "https://github.com/jeremieb/wakapod-terminal"
-  version "0.1.24"
+  version "0.1.25"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/jeremieb/homebrew-wakapod/releases/download/v0.1.24/wakapod-0.1.24-aarch64-apple-darwin.tar.gz"
-      sha256 "16666cd5ade8fcd178795332acea17e32f2888f353e7fddd4719d230d322d5e2"
+      url "https://github.com/jeremieb/homebrew-wakapod/releases/download/v0.1.25/wakapod-0.1.25-aarch64-apple-darwin.tar.gz"
+      sha256 "f82993b875c15f39bb8ec8b8a83a0d5e5d7e3cef624019e01180e006667cc0c9"
     else
-      url "https://github.com/jeremieb/homebrew-wakapod/releases/download/v0.1.24/wakapod-0.1.24-x86_64-apple-darwin.tar.gz"
-      sha256 "a843600534be3231efbfe34cd21262b45400b800034fa38857bfd54e47644119"
+      url "https://github.com/jeremieb/homebrew-wakapod/releases/download/v0.1.25/wakapod-0.1.25-x86_64-apple-darwin.tar.gz"
+      sha256 "844cbc6604b04157610ec69f9c76c4c255b4dc523a80f89f79821204ed1dbe0c"
     end
   end
 
